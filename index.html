@@ -1,0 +1,60 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <link rel="stylesheet" href="./css/styles.css">
+    <div id="body">
+        <section id="ventas" hidden>
+            <div class="ProcVen">
+                <h5 id="ventas_lblVentas">Procesar Vendedor</h5>
+            </div>
+            <div>
+                <label>Nombre:
+                    <input type="text" id="vendedores_inNombre" placeholder="Ej:Carlos"/>
+                </label>
+            </div>
+            <div>
+                <label>Mont Ventas:
+                    <input type="text" id="vendedores_inMontVentas" placeholder="Ej:50">
+                </label>
+            </div>
+            <div>
+                <label>Peso:
+                    <input type="number" id="vendedores_inPeso"placeholder="Ej:70">
+                </label>
+            </div>
+            <div>
+                <button id="vendedores_btCancelar">Cancelar</button>
+                <button id="vendedores_btAceptar">Aceptar</button>
+            </div>
+        </section>
+        <hr>
+        <div class="BttProVen">
+            <button id="body_btProcesarVendedor">Procesar Vendedor</button>
+        </div>
+
+        <div>
+            Cantidad de ventas que fueron por 100$ o menos: <span id="body_lblmenos100">0</span>
+        </div>
+        <div>
+            Cantidad de ventas mayores a 100$: <span id="body_lblmas100">0</span>
+        </div>
+        <div>
+            Monto total de las ventas: <span id="body_lbltotVentas">0</span>
+        </div>
+        <div>
+            Mejor Vendedor: <span id="body_lblMejVen"></span>
+        </div>
+        <div>
+            El Promedio de Peso es: <span id="body_lblPromedioPeso">0</span>kg
+        </div>
+  <script type="module">
+        import cVentas from "./dist/controllers/Cl_cVentas.js";
+        new cVentas();
+   </script>
+</body> 
+</html>
